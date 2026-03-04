@@ -1,0 +1,22 @@
+{
+  "name": "superpowers-marketplace",
+  "owner": {
+    "name": "jcarlos7121"
+  },
+  "metadata": {
+    "description": "Superpowers plugin marketplace",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/jcarlos7121/superpowers.git"
+      },
+      "description": "Core skills library: TDD, debugging, collaboration patterns, team-based execution, and proven techniques",
+      "version": "4.3.0",
+      "strict": true
+    }
+  ]
+}
